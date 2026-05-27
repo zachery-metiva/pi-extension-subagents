@@ -1,0 +1,43 @@
+{
+  "name": "pi-subagent-dispatch",
+  "version": "0.1.0",
+  "description": "Pi extension that adds a dispatch_subagent tool, runs sub-conversations against frontier or local models, and records per-dispatch telemetry as JSONL.",
+  "type": "module",
+  "main": "dispatch-subagent.ts",
+  "license": "MIT",
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/<your-user>/pi-subagent-dispatch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/<your-user>/pi-subagent-dispatch/issues"
+  },
+  "homepage": "https://github.com/<your-user>/pi-subagent-dispatch#readme",
+  "keywords": [
+    "pi",
+    "pi-coding-agent",
+    "subagent",
+    "ai-agent",
+    "llm",
+    "tool-calling",
+    "extension",
+    "orchestration",
+    "lm-studio"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mariozechner/pi-ai": "^0.73.0",
+    "@mariozechner/pi-coding-agent": "^0.73.0",
+    "yaml": "^2.3.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
