@@ -8,12 +8,12 @@
   "author": "",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zachery-metiva/pi-extension-subagents.git"
+    "url": "git+https://github.com/zachery-metiva/pi-subagent-dispatch.git"
   },
   "bugs": {
-    "url": "https://github.com/zachery-metiva/pi-extension-subagents/issues"
+    "url": "https://github.com/zachery-metiva/pi-subagent-dispatch/issues"
   },
-  "homepage": "https://github.com/zachery-metiva/pi-extension-subagents#readme",
+  "homepage": "https://github.com/zachery-metiva/pi-subagent-dispatch#readme",
   "keywords": [
     "pi",
     "pi-coding-agent",

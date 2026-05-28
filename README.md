@@ -56,8 +56,8 @@ Download LM Studio, load a Gemma model, and start the local server. Default endp
 ### 3. Install this extension
 
 ```bash
-git clone https://github.com/zachery-metiva/pi-extension-subagents.git
-cd pi-extension-subagents
+git clone https://github.com/zachery-metiva/pi-subagent-dispatch.git
+cd pi-subagent-dispatch
 npm install
 ```
 
